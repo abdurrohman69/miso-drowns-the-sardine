@@ -23,6 +23,10 @@ The winning line (190 characters):
 Set `ENTRY_OUTPUT` to write somewhere else, e.g.
 `ENTRY_OUTPUT=/tmp/entry.txt python3 main.py`.
 
+The champion was picked by blind swap-order pairwise duels against a
+winner-archetype line; split pairs counted as ties and were
+discarded, and Miso won every duel in both orders.
+
 ## License
 
 MIT — see `LICENSE`.
